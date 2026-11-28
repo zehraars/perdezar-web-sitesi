@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PERDEZAR — Görüşler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="gorusler.css" />
+</head>
+<body class="reviews-page">
+  <header class="top-bar">
+    <a href="index.html" class="brand">
+      <span class="brand-name">PERDEZAR</span>
+      <span class="brand-sub">PERDE ATÖLYESİ</span>
+    </a>
+    <a href="index.html" class="back-btn">← Ana Sayfa</a>
+  </header>
+
+  <main class="reviews-main">
+    <section class="reviews-info">
+      <p class="eyebrow">FİKİR &amp; GÖRÜŞ</p>
+      <h1 class="reviews-title">
+        Görüşünüz bizim<br />
+        için <em>değerli.</em>
+      </h1>
+      <p class="reviews-desc">
+        Ürünlerimiz ve hizmetimiz hakkındaki düşüncelerinizi bizimle paylaşabilirsiniz.
+      </p>
+    </section>
+
+    <section class="form-card" aria-label="Görüş bildirme formu">
+      <h2 class="form-heading">Görüş Bildir</h2>
+
+      <form action="#" method="post" class="review-form">
+        <div class="form-group">
+          <label for="gorus-ad">Adınız Soyadınız</label>
+          <input id="gorus-ad" name="gorus-ad" type="text" placeholder="Adınızı yazın" required />
+        </div>
+
+        <div class="form-group">
+          <label for="eposta">E-posta Adresiniz</label>
+          <input id="eposta" name="eposta" type="email" placeholder="ornek@mail.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="puan">Puanınız</label>
+          <select id="puan" name="puan" required>
+            <option value="" selected disabled>Puan seçin</option>
+            <option value="5">5 - Mükemmel</option>
+            <option value="4">4 - Çok İyi</option>
+            <option value="3">3 - Orta</option>
+            <option value="2">2 - Geliştirilmeli</option>
+            <option value="1">1 - Zayıf</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="gorus-metni">Fikriniz veya Görüşünüz</label>
+          <textarea id="gorus-metni" name="gorus-metni" rows="4" placeholder="Görüşünüzü buraya yazın..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          <span>Görüşü Gönder</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Sayfa geçişleri">
+    <a href="index.html" class="nav-card">
+      <span class="nav-num">01</span>
+      <span class="nav-label">Ana Sayfa</span>
+    </a>
+    <a href="iletisim.html" class="nav-card">
+      <span class="nav-num">02</span>
+      <span class="nav-label">İletişim</span>
+    </a>
+    <a href="hakkimizda.html" class="nav-card">
+      <span class="nav-num">03</span>
+      <span class="nav-label">Hakkımızda</span>
+    </a>
+    <a href="urunler.html" class="nav-card">
+      <span class="nav-num">04</span>
+      <span class="nav-label">Ürünler</span>
+    </a>
+    <a href="siparis.html" class="nav-card">
+      <span class="nav-num">05</span>
+      <span class="nav-label">Sipariş</span>
+    </a>
+    <a href="gorusler.html" class="nav-card active">
+      <span class="nav-num">06</span>
+      <span class="nav-label">Görüşler</span>
+    </a>
+  </nav>
+</body>
+</html>

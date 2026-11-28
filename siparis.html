@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PERDEZAR — Sipariş</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="siparis.css" />
+</head>
+<body class="order-page">
+  <header class="top-bar">
+    <a href="index.html" class="brand">
+      <span class="brand-name">PERDEZAR</span>
+      <span class="brand-sub">PERDE ATÖLYESİ</span>
+    </a>
+    <a href="index.html" class="back-btn">← Ana Sayfa</a>
+  </header>
+
+  <main class="order-main">
+    <section class="order-info">
+      <p class="eyebrow">SİPARİŞ OLUŞTUR</p>
+      <h1 class="order-title">
+        Pencereniz için<br />
+        <em>ilk adımı</em> atın.
+      </h1>
+      <p class="order-desc">
+        Bilgilerinizi bırakın, uzman ekibimiz en kısa sürede sizi arasın.
+      </p>
+
+      <ol class="step-list">
+        <li>
+          <span class="step-num">01</span>
+          <span class="step-text">Formu doldurun</span>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <span class="step-text">Sizi arayalım</span>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <span class="step-text">Ölçüye gelelim</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="form-card" aria-label="Sipariş formu">
+      <h2 class="form-heading">SİPARİŞ BİLGİLERİ</h2>
+
+      <form action="#" method="post" class="order-form">
+        <div class="form-group">
+          <label for="ad-soyad">Adınız Soyadınız</label>
+          <input id="ad-soyad" name="ad-soyad" type="text" placeholder="Adınızı ve soyadınızı yazın" required />
+        </div>
+
+        <div class="form-group">
+          <label for="telefon">Telefon Numaranız</label>
+          <input id="telefon" name="telefon" type="tel" placeholder="+90 (5__) ___ __ __" required />
+        </div>
+
+        <div class="form-group">
+          <label for="perde-modeli">Perde Modeli Seçimi</label>
+          <select id="perde-modeli" name="perde-modeli" required>
+            <option value="" selected disabled>Bir model seçin</option>
+            <option value="tul-perde">Tül Perde</option>
+            <option value="fon-perde">Fon Perde</option>
+            <option value="zebra-stor">Zebra &amp; Stor</option>
+            <option value="blackout-perde">Blackout Perde</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="pencere-olcusu">Pencere Ölçüsü (En × Boy cm)</label>
+          <input id="pencere-olcusu" name="pencere-olcusu" type="text" placeholder="Örn. 240 × 260 cm" required />
+        </div>
+
+        <button type="submit" class="submit-btn">
+          <span>Siparişi Oluştur</span>
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <p class="privacy-note">Bilgileriniz yalnızca sipariş süreciniz için kullanılacaktır.</p>
+      </form>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Sayfa geçişleri">
+    <a href="index.html" class="nav-card">
+      <span class="nav-num">01</span>
+      <span class="nav-label">Ana Sayfa</span>
+    </a>
+    <a href="iletisim.html" class="nav-card">
+      <span class="nav-num">02</span>
+      <span class="nav-label">İletişim</span>
+    </a>
+    <a href="hakkimizda.html" class="nav-card">
+      <span class="nav-num">03</span>
+      <span class="nav-label">Hakkımızda</span>
+    </a>
+    <a href="urunler.html" class="nav-card">
+      <span class="nav-num">04</span>
+      <span class="nav-label">Ürünler</span>
+    </a>
+    <a href="siparis.html" class="nav-card active">
+      <span class="nav-num">05</span>
+      <span class="nav-label">Sipariş</span>
+    </a>
+    <a href="gorusler.html" class="nav-card">
+      <span class="nav-num">06</span>
+      <span class="nav-label">Görüşler</span>
+    </a>
+  </nav>
+</body>
+</html>
